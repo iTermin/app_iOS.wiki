@@ -1,4 +1,4 @@
-### Database Non Relational
+### Non Relational Database
 Termin has a Database Non Relational in Firebase platform. The databases defines two collections of data, the users and meetings information.
 
 The _**users**_ collection saves information like email, name, photo, also particular information about his residence like country, timezone, etc. In other hand, this collection has information about his meetings, which it divides:
